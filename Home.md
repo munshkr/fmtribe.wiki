@@ -1,9 +1,5 @@
 # FMTribe #
 
-### Issue Tracker ###
-
-[Pivotal Tracker project](https://www.pivotaltracker.com/projects/730819)
-
 ### Useful links ###
 
 * [Programmer's Guide to Yamaha YMF 262/OPL3 FM Music Synthesizer](http://www.fit.vutbr.cz/~arnost/opl/opl3.html): OPL3 quick reference.
