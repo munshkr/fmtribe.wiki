@@ -1,6 +1,12 @@
 These instructions were taken from the official [DJGPP
 website](http://www.delorie.com/djgpp).  Follow this example, substituting
-paths as appropriate (type the bold parts):
+paths as appropriate (type the bold parts).
+
+First download the following files and copy them to your DOS drive:
+* [unzip32.exe](http://www.delorie.com/pub/djgpp/current/unzip32.exe): to unzip the zip files
+* [v2gnu/gcc820b.zip](http://www.delorie.com/pub/djgpp/current/v2gnu/gcc820b.zip): Basic GCC compiler
+* [v2gnu/mak421b.zip](http://www.delorie.com/pub/djgpp/current/v2gnu/mak421b.zip): Make (processes makefiles)
+* [v2misc/csdpmi7b.zip](http://www.delorie.com/pub/djgpp/current/v2misc/csdpmi7b.zip): CWSDPMI - DPMI server
 
 ```
 C:\> mkdir djgpp
